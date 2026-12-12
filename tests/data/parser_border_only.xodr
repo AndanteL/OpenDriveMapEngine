@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenDRIVE>
+    <header revMajor="1" revMinor="7" name="parser-border-test" version="1.00" date="2026-08-23" north="0" south="0" east="10" west="0"/>
+    <road name="border-road" length="10" id="border" junction="-1" rule="RHT">
+        <planView>
+            <geometry s="0" x="0" y="0" hdg="0" length="10"><line/></geometry>
+        </planView>
+        <lanes>
+            <laneSection s="0">
+                <left>
+                    <lane id="2" type="driving" level="false"><border sOffset="0" a="7" b="0" c="0" d="0"/></lane>
+                    <lane id="1" type="driving" level="false"><border sOffset="0" a="3" b="0" c="0" d="0"/></lane>
+                </left>
+                <center><lane id="0" type="none" level="false"/></center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <width sOffset="0" a="4" b="0" c="0" d="0"/>
+                        <border sOffset="0" a="-99" b="0" c="0" d="0"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false"><border sOffset="0" a="-8" b="0" c="0" d="0"/></lane>
+                </right>
+            </laneSection>
+        </lanes>
+    </road>
+</OpenDRIVE>

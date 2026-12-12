@@ -1,0 +1,9 @@
+@PACKAGE_INIT@
+
+if(@NEWMAP_BUILD_OSI@)
+    include("${CMAKE_CURRENT_LIST_DIR}/NewMapFindOsi370.cmake")
+    newmap_find_osi_370(NewMap::Osi370)
+endif()
+
+include("${CMAKE_CURRENT_LIST_DIR}/OpenDriveTargets.cmake")
+check_required_components(OpenDrive)

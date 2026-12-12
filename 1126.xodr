@@ -1,0 +1,2160 @@
+<?xml version="1.0" standalone="yes"?>
+<OpenDRIVE>
+    <header revMajor="1" revMinor="5" name="" version="1.00" date="Tue Nov 26 09:02:18 2024" north="0.0000000000000000e+00" south="0.0000000000000000e+00" east="0.0000000000000000e+00" west="0.0000000000000000e+00">
+    </header>
+    <road name="" length="1.7917475251982677e+02" id="4" junction="-1" rule="RHT">
+        <link>
+            <successor elementType="junction" elementId="3" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="0.0000000000000000e+00" y="0.0000000000000000e+00" hdg="-2.4222963976354950e+00" length="5.9043784467323682e+01">
+                <line/>
+            </geometry>
+            <geometry s="5.9043784467323682e+01" x="-4.4416843000000000e+01" y="-3.8901318000000003e+01" hdg="-2.4220087159734804e+00" length="6.5435268052503076e+01">
+                <line/>
+            </geometry>
+            <geometry s="1.2447905251982675e+02" x="-9.3629400000000004e+01" y="-8.2027859000000007e+01" hdg="-2.4237660672320613e+00" length="5.4695700000000002e+01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <left>
+                    <lane id="4" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="3" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="none" weight="standard" color="standard" laneChange="both" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </left>
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-3" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="none" weight="standard" color="standard" laneChange="both" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="-4" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="2.5300000000000000e+02" id="5" junction="-1" rule="RHT">
+        <link>
+            <predecessor elementType="junction" elementId="3" />
+            <successor elementType="junction" elementId="1" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.4236063361698876e+02" y="-1.2458142010667481e+02" hdg="-2.4214464762712233e+00" length="2.5300000000000000e+02">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <left>
+                    <lane id="4" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="3" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </left>
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-3" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="-4" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="4.7000000000000000e+01" id="381" junction="-1" rule="RHT">
+        <link>
+            <predecessor elementType="junction" elementId="1" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.4278509990088202e+02" y="-2.8709026460236294e+02" hdg="2.3036114285814020e+00" length="4.7000000000000000e+01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <left>
+                    <lane id="3" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.2000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="yellow" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                </left>
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="yellow" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.2000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="-3" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="2.9000000000000036e+01" id="382" junction="-1" rule="RHT">
+        <link>
+            <successor elementType="junction" elementId="1" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.0966367121715825e+02" y="-3.2445811271386464e+02" hdg="2.2930601168122569e+00" length="2.9000000000000036e+01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <left>
+                    <lane id="3" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.2000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="yellow" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                </left>
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="yellow" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.2000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="-3" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="5.0000000000000014e+01" id="422" junction="-1" rule="RHT">
+        <link>
+            <predecessor elementType="junction" elementId="3" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.4536457832858196e+02" y="-1.1425414548206261e+02" hdg="2.2934749283257574e+00" length="5.0000000000000014e+01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <left>
+                    <lane id="3" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="yellow" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                </left>
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="yellow" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="-3" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="4.9999999999999993e+01" id="423" junction="-1" rule="RHT">
+        <link>
+            <successor elementType="junction" elementId="3" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-9.8369600072211455e+01" y="-1.6691276415357086e+02" hdg="2.2951770806803751e+00" length="4.9999999999999993e+01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <left>
+                    <lane id="3" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="yellow" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                </left>
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="yellow" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="-3" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.0000052797222443e+01" id="426" junction="3" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="4" contactPoint="end" />
+            <successor elementType="road" elementId="5" contactPoint="start" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.3482822869961473e+02" y="-1.1800390814758988e+02" hdg="-2.4237660672370303e+00" length="4.9939930729170641e+00">
+                <line/>
+            </geometry>
+            <geometry s="4.9939930729170641e+00" x="-1.3858988939944786e+02" y="-1.2128870275180306e+02" hdg="-2.4237660672370636e+00" length="0.0000000000000000e+00">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="4.9939930729170641e+00" x="-1.3858988939944786e+02" y="-1.2128870275180306e+02" hdg="-2.4237660672358219e+00" length="9.0516997395289952e-03">
+                <arc curvature="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="5.0030447726565930e+00" x="-1.3859671437825233e+02" y="-1.2129464858188494e+02" hdg="-2.4260870207289309e+00" length="0.0000000000000000e+00">
+                 <spiral curvStart="-2.5641025641025644e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="5.0030447726565930e+00" x="-1.3859671437825233e+02" y="-1.2129464858188494e+02" hdg="-2.4260870207289309e+00" length="2.4879589743826447e+00">
+                <line/>
+            </geometry>
+            <geometry s="7.4910037470392377e+00" x="-1.4047453038144184e+02" y="-1.2292674751159984e+02" hdg="-2.4260870207239127e+00" length="0.0000000000000000e+00">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="7.4910037470392377e+00" x="-1.4047453038144184e+02" y="-1.2292674751159984e+02" hdg="-2.4260870207289309e+00" length="1.8098123365680729e-02">
+                <arc curvature="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="7.5091018704049182e+00" x="-1.4048816255469993e+02" y="-1.2293865151654899e+02" hdg="-2.4214464762761767e+00" length="0.0000000000000000e+00">
+                 <spiral curvStart="2.5641025641025644e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="7.5091018704049182e+00" x="-1.4048816255469993e+02" y="-1.2293865151654899e+02" hdg="-2.4214464762761767e+00" length="2.4909509268175243e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                            <predecessor id="-2"/>
+                            <successor id="-2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-3" type="driving" level="false">
+                        <link>
+                            <predecessor id="-3"/>
+                            <successor id="-3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="9.0441163988169890e+00" id="429" junction="3" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="4" contactPoint="end" />
+            <successor elementType="road" elementId="422" contactPoint="start" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.3745922522384532e+02" y="-1.1499095987563324e+02" hdg="-2.4237660672370458e+00" length="1.0288200023305623e+00">
+                <line/>
+            </geometry>
+            <geometry s="1.0288200023305623e+00" x="-1.3823417058589277e+02" y="-1.1566766533817703e+02" hdg="-2.4237660672370325e+00" length="6.4102564102564111e-02">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="1.0929225664331264e+00" x="-1.3828257019018116e+02" y="-1.1570969618827360e+02" hdg="-2.4319843446848379e+00" length="6.0430802512223121e+00">
+                <arc curvature="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="7.1360028176554380e+00" x="-1.4372740963749308e+02" y="-1.1535448638266286e+02" hdg="2.3016932057710786e+00" length="6.4102564102564111e-02">
+                 <spiral curvStart="-2.5641025641025644e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="7.2001053817580019e+00" x="-1.4376993824554103e+02" y="-1.1530652356839572e+02" hdg="2.2934749283257565e+00" length="1.8440110170589863e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                            <predecessor id="-3"/>
+                            <successor id="-2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="border" level="false">
+                        <link>
+                            <predecessor id="-4"/>
+                            <successor id="-3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                        <height sOffset="0.0000000000000000e+00" inner="0.0000000000000000e+00" outer="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.5235165699195562e+01" id="432" junction="3" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="4" contactPoint="end" />
+            <successor elementType="road" elementId="423" contactPoint="end" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.3515710326514355e+02" y="-1.1762728961359531e+02" hdg="-2.4237660672370178e+00" length="1.6519481660292223e+00">
+                <line/>
+            </geometry>
+            <geometry s="1.6519481660292223e+00" x="-1.3640141185819886e+02" y="-1.1871385708434714e+02" hdg="-2.4237660672320445e+00" length="6.4102564102564111e-02">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="1.7160507301317864e+00" x="-1.3644958045655667e+02" y="-1.1875615247638169e+02" hdg="-2.4155477897842390e+00" length="6.0875643637363508e+00">
+                <arc curvature="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="7.8036150938681370e+00" x="-1.3680219283707191e+02" y="-1.2423292590408606e+02" hdg="-8.5463385036466200e-01" length="6.4102564102564111e-02">
+                 <spiral curvStart="2.5641025641025644e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="7.8677176579707009e+00" x="-1.3675984567286986e+02" y="-1.2428104899356633e+02" hdg="-8.4641557291437586e-01" length="7.3674480412248622e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                            <predecessor id="-2"/>
+                            <successor id="2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="2.0582663966737051e+01" id="435" junction="3" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="422" contactPoint="start" />
+            <successor elementType="road" elementId="423" contactPoint="end" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.4536457832858196e+02" y="-1.1425414548206260e+02" hdg="-8.4811772527396823e-01" length="3.9855970485970498e+00">
+                <line/>
+            </geometry>
+            <geometry s="3.9855970485970498e+00" x="-1.4272852001624770e+02" y="-1.1724348995999735e+02" hdg="-8.4811772527397356e-01" length="6.4102564102564111e-02">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="4.0496996126996141e+00" x="-1.4268599140821263e+02" y="-1.1729145277429083e+02" hdg="-8.3989944782616810e-01" length="4.0803253497547431e-02">
+                <arc curvature="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="4.0905028661971619e+00" x="-1.4265859526733908e+02" y="-1.1732169085913729e+02" hdg="-8.2943707513448928e-01" length="6.4102564102564111e-02">
+                 <spiral curvStart="2.5641025641025644e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="4.1546054302997257e+00" x="-1.4261504912670696e+02" y="-1.1736873177421300e+02" hdg="-8.2121879765935812e-01" length="1.2001882534302746e+01">
+                <line/>
+            </geometry>
+            <geometry s="1.6156487964602473e+01" x="-1.3443781151667082e+02" y="-1.2615383105858149e+02" hdg="-8.2121879765935724e-01" length="6.4102564102564111e-02">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="1.6220590528705038e+01" x="-1.3439426537603075e+02" y="-1.2620087197366306e+02" hdg="-8.2943707510716358e-01" length="3.4164859392075198e-02">
+                <arc curvature="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="1.6254755388097113e+01" x="-1.3437130481802475e+02" y="-1.2622617104339670e+02" hdg="-8.3819729546410571e-01" length="6.4102564102564111e-02">
+                 <spiral curvStart="-2.5641025641025644e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="1.6318857952199679e+01" x="-1.3432869463162797e+02" y="-1.2627406139806594e+02" hdg="-8.4641557291439184e-01" length="4.2638060145373773e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                            <predecessor id="2"/>
+                            <successor id="2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="8.1262957613794100e+00" id="438" junction="3" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="422" contactPoint="start" />
+            <successor elementType="road" elementId="5" contactPoint="start" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.4573959673127948e+02" y="-1.1458484352807770e+02" hdg="-8.4811772527396467e-01" length="1.8009619329070448e+00">
+                <line/>
+            </geometry>
+            <geometry s="1.8009619329070448e+00" x="-1.4454844754696634e+02" y="-1.1593563126287930e+02" hdg="-8.4811772527396201e-01" length="6.4102564102564111e-02">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="1.8650644970096089e+00" x="-1.4450618235692204e+02" y="-1.1598382636393359e+02" hdg="-8.5633600272176746e-01" length="6.0718795648060819e+00">
+                <arc curvature="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="7.9369440618156908e+00" x="-1.4485639055942789e+02" y="-1.2144957463726807e+02" hdg="-2.4132281988258910e+00" length="6.4102564102564111e-02">
+                 <spiral curvStart="-2.5641025641025644e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="8.0010466259182547e+00" x="-1.4490446092028628e+02" y="-1.2149198164686908e+02" hdg="-2.4214464762762584e+00" length="1.2524913546115476e-01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                            <predecessor id="2"/>
+                            <successor id="-3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="border" level="false">
+                        <link>
+                            <predecessor id="3"/>
+                            <successor id="-4"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                        <height sOffset="0.0000000000000000e+00" inner="0.0000000000000000e+00" outer="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.4019914988364022e+01" id="441" junction="3" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="422" contactPoint="start" />
+            <successor elementType="road" elementId="4" contactPoint="end" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.4536457832858196e+02" y="-1.1425414548206261e+02" hdg="-8.4811772527396911e-01" length="6.3416379605661328e+00">
+                <line/>
+            </geometry>
+            <geometry s="6.3416379605661328e+00" x="-1.4117024376441691e+02" y="-1.1901060735899843e+02" hdg="-8.4811772527397178e-01" length="6.4102564102564111e-02">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="6.4057405246686967e+00" x="-1.4112771515638892e+02" y="-1.1905857017328528e+02" hdg="-8.3989944782616632e-01" length="6.0430802512416992e+00">
+                <arc curvature="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="1.2448820775910395e+01" x="-1.3568287570906497e+02" y="-1.1941377997892396e+02" hdg="7.0960830890247450e-01" length="6.4102564102564111e-02">
+                 <spiral curvStart="2.5641025641025644e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="1.2512923340012959e+01" x="-1.3563447610477894e+02" y="-1.1937174912879286e+02" hdg="7.1782658635772467e-01" length="1.5069916483510617e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="none" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="-7.6313346480661711e-03" d="3.6288069052248787e-04"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                            <successor id="2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="5.3419342536463188e-02" d="-2.5401648336574149e-03"/>
+                    </lane>
+                    <lane id="-3" type="driving" level="false">
+                        <link>
+                            <predecessor id="2"/>
+                            <successor id="3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.0000057260394755e+01" id="444" junction="3" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="5" contactPoint="start" />
+            <successor elementType="road" elementId="4" contactPoint="end" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.4236063361698876e+02" y="-1.2458142010667481e+02" hdg="7.2014617732352815e-01" length="2.8465940657866251e+00">
+                <line/>
+            </geometry>
+            <geometry s="2.8465940657866251e+00" x="-1.4022082228756392e+02" y="-1.2270410680042123e+02" hdg="7.2014617732351160e-01" length="0.0000000000000000e+00">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="2.8465940657866251e+00" x="-1.4022082228756392e+02" y="-1.2270410680042123e+02" hdg="7.2014617732475306e-01" length="2.1114496105177905e-02">
+                <arc curvature="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="2.8677085618918028e+00" x="-1.4020491270688166e+02" y="-1.2269022493817837e+02" hdg="7.1473220365111978e-01" length="0.0000000000000000e+00">
+                 <spiral curvStart="-2.5641025641025644e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="2.8677085618918028e+00" x="-1.4020491270688166e+02" y="-1.2269022493817837e+02" hdg="7.1473220365111978e-01" length="2.1274206202112289e+00">
+                <line/>
+            </geometry>
+            <geometry s="4.9951291821030317e+00" x="-1.3859813831757887e+02" y="-1.2129588116525214e+02" hdg="7.1473220365109924e-01" length="0.0000000000000000e+00">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="4.9951291821030317e+00" x="-1.3859813831756423e+02" y="-1.2129588116523945e+02" hdg="7.1473220365111978e-01" length="1.2068092555946564e-02">
+                <arc curvature="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="5.0071972746589779e+00" x="-1.3858903591616703e+02" y="-1.2128795746468144e+02" hdg="7.1782658635773700e-01" length="0.0000000000000000e+00">
+                 <spiral curvStart="2.5641025641025644e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="5.0071972746589779e+00" x="-1.3858903591616703e+02" y="-1.2128795746468144e+02" hdg="7.1782658635773700e-01" length="4.9928599857357758e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                            <predecessor id="2"/>
+                            <successor id="2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-3" type="driving" level="false">
+                        <link>
+                            <predecessor id="3"/>
+                            <successor id="3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="9.5883151261352335e+00" id="447" junction="3" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="5" contactPoint="start" />
+            <successor elementType="road" elementId="423" contactPoint="end" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.3972265536948643e+02" y="-1.2758825744276476e+02" hdg="7.2014617732351160e-01" length="4.9489598869419360e-01">
+                <line/>
+            </geometry>
+            <geometry s="4.9489598869419360e-01" x="-1.3935063743541471e+02" y="-1.2726187622952691e+02" hdg="7.2014617732350628e-01" length="6.4102564102564111e-02">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="5.5899855279675770e-01" x="-1.3930233545562629e+02" y="-1.2721973322531940e+02" hdg="7.1192789987570104e-01" length="6.0454882618058319e+00">
+                <arc curvature="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="6.6044868146025895e+00" x="-1.3385507567562465e+02" y="-1.2756410199712269e+02" hdg="-8.3819729545912747e-01" length="6.4102564102564111e-02">
+                 <spiral curvStart="-2.5641025641025644e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="6.6685893787051533e+00" x="-1.3381246548922135e+02" y="-1.2761199235179913e+02" hdg="-8.4641557291438474e-01" length="2.9197257474300806e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                            <predecessor id="3"/>
+                            <successor id="2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="border" level="false">
+                        <link>
+                            <predecessor id="4"/>
+                            <successor id="3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                        <height sOffset="0.0000000000000000e+00" inner="0.0000000000000000e+00" outer="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.3640241760590561e+01" id="450" junction="3" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="5" contactPoint="start" />
+            <successor elementType="road" elementId="422" contactPoint="start" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.4203088633605097e+02" y="-1.2495727477368604e+02" hdg="7.2014617732354180e-01" length="1.1366482753868310e+00">
+                <line/>
+            </geometry>
+            <geometry s="1.1366482753868310e+00" x="-1.4117645721794213e+02" y="-1.2420766141730316e+02" hdg="7.2014617732354136e-01" length="6.4102564102564111e-02">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="1.2007508394893951e+00" x="-1.4112838685709096e+02" y="-1.2416525440770863e+02" hdg="7.2836445477134681e-01" length="6.0718795648060544e+00">
+                <arc curvature="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="7.2726304042954499e+00" x="-1.4077817865460614e+02" y="-1.1869950613437753e+02" hdg="2.2852566508754633e+00" length="6.4102564102564111e-02">
+                 <spiral curvStart="2.5641025641025644e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="7.3367329683980138e+00" x="-1.4082044384465044e+02" y="-1.1865131103332324e+02" hdg="2.2934749283257507e+00" length="6.3035087921925479e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                            <predecessor id="2"/>
+                            <successor id="-2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="9.6989991274458323e+00" id="453" junction="3" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="423" contactPoint="end" />
+            <successor elementType="road" elementId="4" contactPoint="end" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.3112873562044120e+02" y="-1.2913593212476371e+02" hdg="2.2951770806803697e+00" length="2.8607971246059094e+00">
+                <line/>
+            </geometry>
+            <geometry s="2.8607971246059094e+00" x="-1.3302450522958824e+02" y="-1.2699345277196053e+02" hdg="2.2951770806754119e+00" length="6.4102564102564111e-02">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="2.9248996887084737e+00" x="-1.3306685239377609e+02" y="-1.2694532968247532e+02" hdg="2.2869588032276065e+00" length="6.0875643637362913e+00">
+                <arc curvature="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="9.0124640524447646e+00" x="-1.3271424001326810e+02" y="-1.2146855625477743e+02" hdg="7.2604486380804456e-01" length="6.4102564102564111e-02">
+                 <spiral curvStart="-2.5641025641025644e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="9.0765666165473284e+00" x="-1.3266607141491647e+02" y="-1.2142626086272973e+02" hdg="7.1782658635775742e-01" length="6.2243251089850449e-01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                            <predecessor id="-2"/>
+                            <successor id="3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="border" level="false">
+                        <link>
+                            <predecessor id="-3"/>
+                            <successor id="4"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="broken" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="both" height="1.9999999552965164e-02">
+                        </roadMark>
+                        <height sOffset="0.0000000000000000e+00" inner="0.0000000000000000e+00" outer="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="2.0582488887004008e+01" id="456" junction="3" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="423" contactPoint="end" />
+            <successor elementType="road" elementId="422" contactPoint="start" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.3150319058167833e+02" y="-1.2946726802985839e+02" hdg="2.2951770806803724e+00" length="3.9910291997466310e+00">
+                <line/>
+            </geometry>
+            <geometry s="3.9910291997466310e+00" x="-1.3414793312599292e+02" y="-1.2647834666128367e+02" hdg="2.2951770806803733e+00" length="6.4102564102564111e-02">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="4.0551317638491948e+00" x="-1.3419054331238971e+02" y="-1.2643045630661443e+02" hdg="2.3033953581281787e+00" length="2.9822324092343422e-02">
+                <arc curvature="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="4.0849540879415382e+00" x="-1.3421057317890157e+02" y="-1.2640836171160331e+02" hdg="2.3110421078954460e+00" length="6.4102564102564111e-02">
+                 <spiral curvStart="2.5641025641025644e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="4.1490566520441021e+00" x="-1.3425406691388238e+02" y="-1.2636127233834593e+02" hdg="2.3192603853072042e+00" length="1.2549675447963258e+01">
+                <line/>
+            </geometry>
+            <geometry s="1.6698732100007362e+01" x="-1.4279429832218221e+02" y="-1.1716568636778914e+02" hdg="2.3192603853022402e+00" length="6.4102564102564111e-02">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="1.6762834664109928e+01" x="-1.4283779205716098e+02" y="-1.1711859699452987e+02" hdg="2.3110421078544343e+00" length="3.6460718125043978e-02">
+                <arc curvature="-2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="1.6799295382234973e+01" x="-1.4286225750649206e+02" y="-1.1709156338446036e+02" hdg="2.3016932057710893e+00" length="6.4102564102564111e-02">
+                 <spiral curvStart="-2.5641025641025644e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="1.6863397946337539e+01" x="-1.4290478611452028e+02" y="-1.1704360057017372e+02" hdg="2.2934749283257685e+00" length="3.7190909406664718e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                            <predecessor id="-2"/>
+                            <successor id="-2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.4567186946196435e+01" id="459" junction="3" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="423" contactPoint="end" />
+            <successor elementType="road" elementId="5" contactPoint="start" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-1.3150319058167833e+02" y="-1.2946726802985839e+02" hdg="2.2951770806803835e+00" length="7.4176487929770589e+00">
+                <line/>
+            </geometry>
+            <geometry s="7.4176487929770589e+00" x="-1.3641865733466923e+02" y="-1.2391211724736877e+02" hdg="2.2951770806803800e+00" length="6.4102564102564111e-02">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="7.4817513570796228e+00" x="-1.3646126752106602e+02" y="-1.2386422689269953e+02" hdg="2.3033953581281850e+00" length="6.0454882617866215e+00">
+                <arc curvature="2.5641025641025644e-01"/>
+            </geometry>
+            <geometry s="1.3527239618866243e+01" x="-1.4190852730105226e+02" y="-1.2351985812087018e+02" hdg="-2.4296647537214984e+00" length="6.4102564102564111e-02">
+                 <spiral curvStart="2.5641025641025644e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="1.3591342182968807e+01" x="-1.4195682928084821e+02" y="-1.2356200112508381e+02" hdg="-2.4214464762761607e+00" length="9.7584476322762470e-01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="none" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="-7.0687052291988775e-03" d="3.2349898235017167e-04"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                            <successor id="-2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="4.9480936604392137e-02" d="-2.2644928764512014e-03"/>
+                    </lane>
+                    <lane id="-3" type="driving" level="false">
+                        <link>
+                            <predecessor id="-2"/>
+                            <successor id="-3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="2.9399907219630524e+02" id="460" junction="-1" rule="RHT">
+        <link>
+            <predecessor elementType="junction" elementId="1" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.4006022518617385e+02" y="-2.9802851678288312e+02" hdg="-2.4211980625543483e+00" length="2.9399907219630524e+02">
+                <line/>
+            </geometry>
+        </planView>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <left>
+                    <lane id="4" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="3" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </left>
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-3" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                    </lane>
+                    <lane id="-4" type="border" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.0000045418724934e+01" id="466" junction="1" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="5" contactPoint="end" />
+            <successor elementType="road" elementId="460" contactPoint="start" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.3254309512467825e+02" y="-2.9143354426119737e+02" hdg="-2.4214464762761980e+00" length="4.9919152407772387e+00">
+                <line/>
+            </geometry>
+            <geometry s="4.9919152407772387e+00" x="-3.3629556440583599e+02" y="-2.9472568521581513e+02" hdg="-2.4214464762768673e+00" length="6.2302603077046825e-05">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="4.9919775433803153e+00" x="-3.3629561124013753e+02" y="-2.9472572630307042e+02" hdg="-2.4215087788787022e+00" length="6.2650842720834987e-05">
+                <arc curvature="-2.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="4.9920401942230361e+00" x="-3.3629565834052420e+02" y="-2.9472576761507622e+02" hdg="-2.4216340805641439e+00" length="6.2302603077046825e-05">
+                 <spiral curvStart="-2.0000000000000000e+00" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="4.9921024968261136e+00" x="-3.3629570518338704e+02" y="-2.9472580869257251e+02" hdg="-2.4216956865149051e+00" length="6.3294316702176556e-01">
+                <line/>
+            </geometry>
+            <geometry s="5.6250456638478790e+00" x="-3.3677159848114940e+02" y="-2.9514311268467469e+02" hdg="-2.4216956865101689e+00" length="1.2500000368310260e+00">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="1.9904959702387375e-04"/>
+            </geometry>
+            <geometry s="6.8750457006789052e+00" x="-3.3771140642037653e+02" y="-2.9596728569957349e+02" hdg="-2.4215712805096050e+00" length="1.2499997767979167e+00">
+                <arc curvature="1.9904959702387375e-04"/>
+            </geometry>
+            <geometry s="8.1250454774768226e+00" x="-3.3865104325539374e+02" y="-2.9679165338659578e+02" hdg="-2.4213224685577535e+00" length="1.2500000368310260e+00">
+                 <spiral curvStart="1.9904959702387375e-04" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="9.3750455143078479e+00" x="-3.3959050933092232e+02" y="-2.9761621604816793e+02" hdg="-2.4211980625593017e+00" length="6.2499990441708564e-01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                            <predecessor id="-2"/>
+                            <successor id="-2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-3" type="driving" level="false">
+                        <link>
+                            <predecessor id="-3"/>
+                            <successor id="-3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="8.6178098171716471e+00" id="481" junction="1" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="5" contactPoint="end" />
+            <successor elementType="road" elementId="381" contactPoint="start" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.3518107337218061e+02" y="-2.8842670692510740e+02" hdg="-2.4214464762762313e+00" length="3.0744467759988520e-01">
+                <line/>
+            </geometry>
+            <geometry s="3.0744467759988520e-01" x="-3.3541218240602899e+02" y="-2.8862946501806096e+02" hdg="-2.4214464762762677e+00" length="2.5000000000000005e-03">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="3.0994467759988520e-01" x="-3.3541406185109651e+02" y="-2.8863111355869842e+02" hdg="-2.4217589762750262e+00" length="6.2300096093074604e+00">
+                <arc curvature="-2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="6.5399542869073457e+00" x="-3.4102344056703538e+02" y="-2.8830023991469699e+02" hdg="2.3039239285776945e+00" length="2.5000000000000005e-03">
+                 <spiral curvStart="-2.5000000000000000e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="6.5424542869073461e+00" x="-3.4102511317243398e+02" y="-2.8829838185357886e+02" hdg="2.3036114285814153e+00" length="2.0753555302643010e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                            <predecessor id="-3"/>
+                            <successor id="-2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="border" level="false">
+                        <link>
+                            <predecessor id="-4"/>
+                            <successor id="-3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                        <height sOffset="0.0000000000000000e+00" inner="0.0000000000000000e+00" outer="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.4856006864011055e+01" id="484" junction="1" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="5" contactPoint="end" />
+            <successor elementType="road" elementId="382" contactPoint="end" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.3287284240561604e+02" y="-2.9105768959418612e+02" hdg="-2.4214464762761576e+00" length="1.1566991780997011e+00">
+                <line/>
+            </geometry>
+            <geometry s="1.1566991780997011e+00" x="-3.3374234397445349e+02" y="-2.9182052641186453e+02" hdg="-2.4214464762712122e+00" length="2.5000000000000005e-03">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="1.1591991780997011e+00" x="-3.3374422307602686e+02" y="-2.9182217534401076e+02" hdg="-2.4211339762724537e+00" length="6.2891557579548394e+00">
+                <arc curvature="2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="7.4483549360545407e+00" x="-3.3410737591258476e+02" y="-2.9747158979206165e+02" hdg="-8.4884503678374301e-01" length="2.5000000000000005e-03">
+                 <spiral curvStart="2.5000000000000000e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="7.4508549360545411e+00" x="-3.3410572339569524e+02" y="-2.9747346574194239e+02" hdg="-8.4853253678249363e-01" length="7.4051519279565143e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                            <predecessor id="-2"/>
+                            <successor id="2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="2.0934368498678104e+01" id="487" junction="1" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="381" contactPoint="start" />
+            <successor elementType="road" elementId="382" contactPoint="end" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.4278509990088202e+02" y="-2.8709026460236294e+02" hdg="-8.3798122501831962e-01" length="1.4009801789716999e+01">
+                <line/>
+            </geometry>
+            <geometry s="1.4009801789716999e+01" x="-3.3341303660659196e+02" y="-2.9750366826278918e+02" hdg="-8.3798122501832406e-01" length="2.5000000000000005e-03">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="1.4012301789716998e+01" x="-3.3341136438834542e+02" y="-2.9750552667234621e+02" hdg="-8.3829372501708210e-01" length="3.9705247056762205e-02">
+                <arc curvature="-2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="1.4052007036773761e+01" x="-3.3338495915444872e+02" y="-2.9753517894583200e+02" hdg="-8.4822003678127267e-01" length="2.5000000000000005e-03">
+                 <spiral curvStart="-2.5000000000000000e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="1.4054507036773760e+01" x="-3.3338330624678679e+02" y="-2.9753705455140249e+02" hdg="-8.4853253678253360e-01" length="6.8798614619043406e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                            <predecessor id="2"/>
+                            <successor id="2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="8.9878839781375408e+00" id="493" junction="1" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="381" contactPoint="start" />
+            <successor elementType="road" elementId="460" contactPoint="start" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.4315674697400561e+02" y="-2.8742474696817413e+02" hdg="-8.3798122501825301e-01" length="1.9611532917210701e+00">
+                <line/>
+            </geometry>
+            <geometry s="1.9611532917210701e+00" x="-3.4184480458854608e+02" y="-2.8888246072981019e+02" hdg="-8.3798122501825745e-01" length="2.5000000000000005e-03">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="1.9636532917210701e+00" x="-3.4184313237029954e+02" y="-2.8888431913936722e+02" hdg="-8.3829372501701549e-01" length="6.3303673501641846e+00">
+                <arc curvature="-2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="8.2940206418852540e+00" x="-3.4217748060730162e+02" y="-2.9456460600250989e+02" hdg="-2.4208855625580625e+00" length="2.5000000000000005e-03">
+                 <spiral curvStart="-2.5000000000000000e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="8.2965206418852535e+00" x="-3.4217935929920708e+02" y="-2.9456625540140641e+02" hdg="-2.4211980625593390e+00" length="6.9136333625228619e-01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                            <predecessor id="2"/>
+                            <successor id="-3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="border" level="false">
+                        <link>
+                            <predecessor id="3"/>
+                            <successor id="-4"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                        <height sOffset="0.0000000000000000e+00" inner="0.0000000000000000e+00" outer="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.3554863086683035e+01" id="496" junction="1" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="381" contactPoint="start" />
+            <successor elementType="road" elementId="5" contactPoint="end" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.4278509990088202e+02" y="-2.8709026460236294e+02" hdg="-8.3798122501833117e-01" length="6.5693818819656107e+00">
+                <line/>
+            </geometry>
+            <geometry s="6.5693818819656107e+00" x="-3.3839041511331180e+02" y="-2.9197324769971203e+02" hdg="-8.3798122501833383e-01" length="2.5000000000000005e-03">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="6.5718818819656111e+00" x="-3.3838874250792628e+02" y="-2.9197510576085733e+02" hdg="-8.3766872501957579e-01" length="6.2300096093276824e+00">
+                <arc curvature="2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="1.2801891491293294e+01" x="-3.3277936379197388e+02" y="-2.9230597940487343e+02" hdg="7.1983367731234527e-01" length="2.5000000000000005e-03">
+                 <spiral curvStart="2.5000000000000000e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="1.2804391491293293e+01" x="-3.3277748434691614e+02" y="-2.9230433086420743e+02" hdg="7.2014617731853747e-01" length="7.5047159538973973e-01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="none" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="-8.1639622619714032e-03" d="4.0152685225777415e-04"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                            <successor id="2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="5.7147735833799833e-02" d="-2.8106879658044192e-03"/>
+                    </lane>
+                    <lane id="-3" type="driving" level="false">
+                        <link>
+                            <predecessor id="2"/>
+                            <successor id="3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.0000045552672002e+01" id="499" junction="1" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="460" contactPoint="start" />
+            <successor elementType="road" elementId="5" contactPoint="end" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.4006022518617385e+02" y="-2.9802851678288312e+02" hdg="7.2039459104042813e-01" length="2.8559862938037561e+00">
+                <line/>
+            </geometry>
+            <geometry s="2.8559862938037561e+00" x="-3.3791382158659889e+02" y="-2.9614447609910621e+02" hdg="7.2039459104024361e-01" length="0.0000000000000000e+00">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="2.8559862938037561e+00" x="-3.3791382158659889e+02" y="-2.9614447609910621e+02" hdg="7.2039459104148507e-01" length="2.3224999724718032e-03">
+                <arc curvature="-2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="2.8583087937762279e+00" x="-3.3791207567754202e+02" y="-2.9614294449617603e+02" hdg="7.1981402937456995e-01" length="0.0000000000000000e+00">
+                 <spiral curvStart="-2.5000000000000000e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="2.8583087937762279e+00" x="-3.3791207567754202e+02" y="-2.9614294449617603e+02" hdg="7.1981402937456995e-01" length="2.1470627600049079e+00">
+                <line/>
+            </geometry>
+            <geometry s="5.0053715537811359e+00" x="-3.3629763833557075e+02" y="-2.9472750443592503e+02" hdg="7.1981402937412042e-01" length="0.0000000000000000e+00">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="5.0053715537811359e+00" x="-3.3629763833555580e+02" y="-2.9472750443591195e+02" hdg="7.1981402937456995e-01" length="1.3285917765202271e-03">
+                <arc curvature="2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="5.0067001455576561e+00" x="-3.3629663947522079e+02" y="-2.9472662840273705e+02" hdg="7.2014617731856623e-01" length="0.0000000000000000e+00">
+                 <spiral curvStart="2.5000000000000000e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="5.0067001455576561e+00" x="-3.3629663947522079e+02" y="-2.9472662840273705e+02" hdg="7.2014617731856623e-01" length="4.9933454071143473e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                            <predecessor id="2"/>
+                            <successor id="2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-3" type="driving" level="false">
+                        <link>
+                            <predecessor id="3"/>
+                            <successor id="3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.0048876207980623e+01" id="502" junction="1" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="460" contactPoint="start" />
+            <successor elementType="road" elementId="382" contactPoint="end" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.3742150008043450e+02" y="-3.0103469871622326e+02" hdg="7.2039459104040848e-01" length="8.4836963249612540e-01">
+                <line/>
+            </geometry>
+            <geometry s="8.4836963249612540e-01" x="-3.3678391171493342e+02" y="-3.0047504515416966e+02" hdg="7.2039459104037595e-01" length="2.5000000000000005e-03">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="8.5086963249612535e-01" x="-3.3678203267945145e+02" y="-3.0047339614670966e+02" hdg="7.2008209104161747e-01" length="6.2732085112719034e+00">
+                <arc curvature="-2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="7.1240781437680285e+00" x="-3.3114382925476917e+02" y="-3.0083512513016768e+02" hdg="-8.4822003677635838e-01" length="2.5000000000000005e-03">
+                 <spiral curvStart="-2.5000000000000000e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="7.1265781437680289e+00" x="-3.3114217634710724e+02" y="-3.0083700073573823e+02" hdg="-8.4853253678256024e-01" length="2.9222980642125940e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                            <predecessor id="3"/>
+                            <successor id="2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="border" level="false">
+                        <link>
+                            <predecessor id="4"/>
+                            <successor id="3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                        <height sOffset="0.0000000000000000e+00" inner="0.0000000000000000e+00" outer="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.4556624567593811e+01" id="505" junction="1" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="460" contactPoint="start" />
+            <successor elementType="road" elementId="381" contactPoint="start" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.3973038454795642e+02" y="-2.9840428952455062e+02" hdg="7.2039459104040138e-01" length="1.7473356484783111e+00">
+                <line/>
+            </geometry>
+            <geometry s="1.7473356484783111e+00" x="-3.3841718233347223e+02" y="-2.9725160491360236e+02" hdg="7.2039459104039860e-01" length="2.5000000000000005e-03">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="1.7498356484783111e+00" x="-3.3841530364157421e+02" y="-2.9724995551471244e+02" hdg="7.2070709103915664e-01" length="6.3303673501640461e+00">
+                <arc curvature="2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="8.0802029986423562e+00" x="-3.3808095540455781e+02" y="-2.9156966865157074e+02" hdg="2.3032989285801682e+00" length="2.5000000000000005e-03">
+                 <spiral curvStart="2.5000000000000000e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="8.0827029986423558e+00" x="-3.3808262762283994e+02" y="-2.9156781024201655e+02" hdg="2.3036114285814207e+00" length="6.4739215689514547e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                            <predecessor id="2"/>
+                            <successor id="-2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="2.0934368498678381e+01" id="508" junction="1" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="382" contactPoint="end" />
+            <successor elementType="road" elementId="381" contactPoint="start" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.2883513364294220e+02" y="-3.0269909094226938e+02" hdg="2.2930601168122231e+00" length="6.8798614685009598e+00">
+                <line/>
+            </geometry>
+            <geometry s="6.8798614685009598e+00" x="-3.3338330625114770e+02" y="-2.9753705454645296e+02" hdg="2.2930601168122111e+00" length="2.5000000000000005e-03">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="6.8823614685009602e+00" x="-3.3338495915880969e+02" y="-2.9753517894088242e+02" hdg="2.2933726168109700e+00" length="3.9705247076795958e-02">
+                <arc curvature="2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="6.9220667155777562e+00" x="-3.3341136439271980e+02" y="-2.9750552666738173e+02" hdg="2.3032989285801690e+00" length="2.5000000000000005e-03">
+                 <spiral curvStart="2.5000000000000000e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="6.9245667155777566e+00" x="-3.3341303661096634e+02" y="-2.9750366825782470e+02" hdg="2.3036114285814078e+00" length="1.4009801783100624e+01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                            <predecessor id="-2"/>
+                            <successor id="-2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="9.3443476449614682e+00" id="511" junction="1" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="382" contactPoint="end" />
+            <successor elementType="road" elementId="5" contactPoint="end" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.2845997809515609e+02" y="-3.0236854848665240e+02" hdg="2.2930601168122768e+00" length="2.9030242224272738e+00">
+                <line/>
+            </geometry>
+            <geometry s="2.9030242224272738e+00" x="-3.3037912360554941e+02" y="-3.0019037720185025e+02" hdg="2.2930601168073190e+00" length="2.5000000000000005e-03">
+                <spiral curvStart="-0.0000000000000000e+00" curvEnd="-2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="2.9055242224272737e+00" x="-3.3038077612241784e+02" y="-3.0018850125197213e+02" hdg="2.2927476168085605e+00" length="6.2891557579548678e+00">
+                <arc curvature="-2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="9.1946799803821406e+00" x="-3.3001762328587409e+02" y="-2.9453908680392033e+02" hdg="7.2045867731984359e-01" length="2.5000000000000005e-03">
+                 <spiral curvStart="-2.5000000000000000e-01" curvEnd="-0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="9.1971799803821401e+00" x="-3.3001574418430693e+02" y="-2.9453743787176080e+02" hdg="7.2014617731869279e-01" length="1.4716766457932554e-01">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="driving" level="false">
+                        <link>
+                            <predecessor id="-2"/>
+                            <successor id="3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                    <lane id="-2" type="border" level="false">
+                        <link>
+                            <predecessor id="-3"/>
+                            <successor id="4"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="2.9999999999999999e-01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                        <roadMark sOffset="0.0000000000000000e+00" type="solid" weight="standard" color="standard" width="1.3000000000000000e-01" laneChange="none" height="1.9999999552965164e-02">
+                        </roadMark>
+                        <height sOffset="0.0000000000000000e+00" inner="0.0000000000000000e+00" outer="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <road name="" length="1.5039538936978854e+01" id="514" junction="1" rule="RHT">
+        <link>
+            <predecessor elementType="road" elementId="382" contactPoint="end" />
+            <successor elementType="road" elementId="460" contactPoint="start" />
+        </link>
+        <planView>
+            <geometry s="0.0000000000000000e+00" x="-3.2883513364294220e+02" y="-3.0269909094226938e+02" hdg="2.2930601168122520e+00" length="7.4213713249262554e+00">
+                <line/>
+            </geometry>
+            <geometry s="7.4213713249262554e+00" x="-3.3374129024651506e+02" y="-2.9713075369281546e+02" hdg="2.2930601168122506e+00" length="2.5000000000000005e-03">
+                <spiral curvStart="0.0000000000000000e+00" curvEnd="2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="7.4238713249262558e+00" x="-3.3374294315417711e+02" y="-2.9712887808724491e+02" hdg="2.2933726168110096e+00" length="6.2732085112520810e+00">
+                <arc curvature="2.5000000000000000e-01"/>
+            </geometry>
+            <geometry s="1.3697079836178336e+01" x="-3.3938114657883705e+02" y="-2.9676714910376757e+02" hdg="-2.4215105625555569e+00" length="2.5000000000000005e-03">
+                 <spiral curvStart="2.5000000000000000e-01" curvEnd="0.0000000000000000e+00"/>
+            </geometry>
+            <geometry s="1.3699579836178335e+01" x="-3.3938302561432658e+02" y="-2.9676879811123405e+02" hdg="-2.4211980625593128e+00" length="1.3399591008005174e+00">
+                <line/>
+            </geometry>
+        </planView>
+        <elevationProfile>
+            <elevation s="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+        </elevationProfile>
+        <lateralProfile>
+        </lateralProfile>
+        <lanes>
+            <laneSection s="0.0000000000000000e+00">
+                <center>
+                    <lane id="0" type="driving" level="false">
+                        <link>
+                        </link>
+                    </lane>
+                </center>
+                <right>
+                    <lane id="-1" type="none" level="false">
+                        <link>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="5.0000000000000000e-01" b="0.0000000000000000e+00" c="-6.6316594205660427e-03" d="2.9396554634443300e-04"/>
+                    </lane>
+                    <lane id="-2" type="driving" level="false">
+                        <link>
+                            <successor id="-2"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="4.6421615943962304e-02" d="-2.0577588244110310e-03"/>
+                    </lane>
+                    <lane id="-3" type="driving" level="false">
+                        <link>
+                            <predecessor id="-2"/>
+                            <successor id="-3"/>
+                        </link>
+                        <width sOffset="0.0000000000000000e+00" a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00"/>
+                    </lane>
+                </right>
+            </laneSection>
+        </lanes>
+        <objects>
+        </objects>
+        <signals>
+        </signals>
+        <surface>
+        </surface>
+    </road>
+    <junction name="" id="3">
+        <connection id="0" incomingRoad="4" connectingRoad="426" contactPoint="start">
+            <laneLink from="-2" to="-2"/>
+            <laneLink from="-3" to="-3"/>
+        </connection>
+        <connection id="1" incomingRoad="4" connectingRoad="429" contactPoint="start">
+            <laneLink from="-3" to="-1"/>
+            <laneLink from="-4" to="-2"/>
+        </connection>
+        <connection id="2" incomingRoad="4" connectingRoad="432" contactPoint="start">
+            <laneLink from="-2" to="-1"/>
+        </connection>
+        <connection id="3" incomingRoad="5" connectingRoad="444" contactPoint="start">
+            <laneLink from="2" to="-2"/>
+            <laneLink from="3" to="-3"/>
+        </connection>
+        <connection id="4" incomingRoad="5" connectingRoad="447" contactPoint="start">
+            <laneLink from="3" to="-1"/>
+            <laneLink from="4" to="-2"/>
+        </connection>
+        <connection id="5" incomingRoad="5" connectingRoad="450" contactPoint="start">
+            <laneLink from="2" to="-1"/>
+        </connection>
+        <connection id="6" incomingRoad="422" connectingRoad="435" contactPoint="start">
+            <laneLink from="2" to="-2"/>
+        </connection>
+        <connection id="7" incomingRoad="422" connectingRoad="438" contactPoint="start">
+            <laneLink from="2" to="-1"/>
+            <laneLink from="3" to="-2"/>
+        </connection>
+        <connection id="8" incomingRoad="422" connectingRoad="441" contactPoint="start">
+            <laneLink from="2" to="-3"/>
+        </connection>
+        <connection id="9" incomingRoad="423" connectingRoad="453" contactPoint="start">
+            <laneLink from="-2" to="-1"/>
+            <laneLink from="-3" to="-2"/>
+        </connection>
+        <connection id="10" incomingRoad="423" connectingRoad="456" contactPoint="start">
+            <laneLink from="-2" to="-2"/>
+        </connection>
+        <connection id="11" incomingRoad="423" connectingRoad="459" contactPoint="start">
+            <laneLink from="-2" to="-3"/>
+        </connection>
+    </junction>
+    <junction name="" id="1">
+        <connection id="0" incomingRoad="5" connectingRoad="466" contactPoint="start">
+            <laneLink from="-2" to="-2"/>
+            <laneLink from="-3" to="-3"/>
+        </connection>
+        <connection id="1" incomingRoad="5" connectingRoad="481" contactPoint="start">
+            <laneLink from="-3" to="-1"/>
+            <laneLink from="-4" to="-2"/>
+        </connection>
+        <connection id="2" incomingRoad="5" connectingRoad="484" contactPoint="start">
+            <laneLink from="-2" to="-1"/>
+        </connection>
+        <connection id="3" incomingRoad="381" connectingRoad="487" contactPoint="start">
+            <laneLink from="2" to="-2"/>
+        </connection>
+        <connection id="4" incomingRoad="381" connectingRoad="493" contactPoint="start">
+            <laneLink from="2" to="-1"/>
+            <laneLink from="3" to="-2"/>
+        </connection>
+        <connection id="5" incomingRoad="381" connectingRoad="496" contactPoint="start">
+            <laneLink from="2" to="-3"/>
+        </connection>
+        <connection id="6" incomingRoad="382" connectingRoad="508" contactPoint="start">
+            <laneLink from="-2" to="-2"/>
+        </connection>
+        <connection id="7" incomingRoad="382" connectingRoad="511" contactPoint="start">
+            <laneLink from="-2" to="-1"/>
+            <laneLink from="-3" to="-2"/>
+        </connection>
+        <connection id="8" incomingRoad="382" connectingRoad="514" contactPoint="start">
+            <laneLink from="-2" to="-3"/>
+        </connection>
+        <connection id="9" incomingRoad="460" connectingRoad="499" contactPoint="start">
+            <laneLink from="2" to="-2"/>
+            <laneLink from="3" to="-3"/>
+        </connection>
+        <connection id="10" incomingRoad="460" connectingRoad="502" contactPoint="start">
+            <laneLink from="3" to="-1"/>
+            <laneLink from="4" to="-2"/>
+        </connection>
+        <connection id="11" incomingRoad="460" connectingRoad="505" contactPoint="start">
+            <laneLink from="2" to="-1"/>
+        </connection>
+    </junction>
+</OpenDRIVE>

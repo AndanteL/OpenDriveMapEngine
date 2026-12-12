@@ -1,0 +1,48 @@
+<?xml version="1.0" standalone="yes"?>
+<OpenDRIVE>
+  <header revMajor="1" revMinor="6" name="legacy-topology-collision"
+          version="1.0" date="2026-08-24" north="0" south="0" east="20" west="0"/>
+  <road name="positive-lane" length="10" id="1" junction="-1" rule="RHT">
+    <link/>
+    <planView>
+      <geometry s="0" x="0" y="0" hdg="0" length="10"><line/></geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link/>
+            <width sOffset="0" a="3" b="0" c="0" d="0"/>
+          </lane>
+        </left>
+        <center><lane id="0" type="none" level="false"><link/></lane></center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road name="negative-lane" length="10" id="2" junction="-1" rule="RHT">
+    <link/>
+    <planView>
+      <geometry s="0" x="10" y="0" hdg="0" length="10"><line/></geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <center><lane id="0" type="none" level="false"><link/></lane></center>
+        <right>
+          <lane id="-1" type="driving" level="false"><link/><width sOffset="0" a="1" b="0" c="0" d="0"/></lane>
+          <lane id="-2" type="driving" level="false"><link/><width sOffset="0" a="1" b="0" c="0" d="0"/></lane>
+          <lane id="-3" type="driving" level="false"><link/><width sOffset="0" a="1" b="0" c="0" d="0"/></lane>
+          <lane id="-4" type="driving" level="false"><link/><width sOffset="0" a="1" b="0" c="0" d="0"/></lane>
+          <lane id="-5" type="driving" level="false"><link/><width sOffset="0" a="1" b="0" c="0" d="0"/></lane>
+          <lane id="-6" type="driving" level="false"><link/><width sOffset="0" a="1" b="0" c="0" d="0"/></lane>
+          <lane id="-7" type="driving" level="false"><link/><width sOffset="0" a="1" b="0" c="0" d="0"/></lane>
+          <lane id="-8" type="driving" level="false"><link/><width sOffset="0" a="1" b="0" c="0" d="0"/></lane>
+          <!-- 1 * 10 + 1 == 2 * 10 - 9 == 11 in the legacy ABI. -->
+          <lane id="-9" type="driving" level="false">
+            <link/>
+            <width sOffset="0" a="3" b="0" c="0" d="0"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+</OpenDRIVE>

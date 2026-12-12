@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  core:
+    name: core (${{ matrix.os }}, ${{ matrix.build_type }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, macos-latest]
+        build_type: [Release]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: >
+          cmake -S . -B build-core
+          -DCMAKE_BUILD_TYPE=${{ matrix.build_type }}
+          -DNEWMAP_BUILD_APP=OFF
+          -DNEWMAP_BUILD_OSI=OFF
+          -DNEWMAP_BUILD_TESTS=ON
+      - name: Build
+        run: cmake --build build-core -j 4
+      - name: Test
+        run: ctest --test-dir build-core --output-on-failure --timeout 300
+
+  sanitizers:
+    name: ASan + UBSan
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: >
+          cmake -S . -B build-san
+          -DCMAKE_BUILD_TYPE=Debug
+          -DCMAKE_CXX_FLAGS="-fsanitize=address,undefined -fno-sanitize-recover=undefined -fno-omit-frame-pointer"
+          -DNEWMAP_BUILD_APP=OFF
+          -DNEWMAP_BUILD_OSI=OFF
+          -DNEWMAP_BUILD_TESTS=ON
+      - name: Build
+        run: cmake --build build-san -j 4
+      - name: Test
+        run: ctest --test-dir build-san --output-on-failure --timeout 600
+
+  legacy-app:
+    name: legacy UDP/shared-memory app
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: >
+          cmake -S . -B build-app
+          -DCMAKE_BUILD_TYPE=Release
+          -DNEWMAP_BUILD_APP=ON
+          -DNEWMAP_BUILD_OSI=OFF
+          -DNEWMAP_BUILD_TESTS=ON
+      - name: Build
+        run: cmake --build build-app -j 4
+      - name: Test
+        run: ctest --test-dir build-app --output-on-failure --timeout 300
+
+  # The OSI 3.7.0 adapter (NEWMAP_BUILD_OSI=ON) is intentionally not built
+  # here: it needs a matching OSI v3.7.0 + Protobuf install.  Add a job that
+  # provides them (see README) to cover tests/OsiGroundTruthBuilderTest.cpp.

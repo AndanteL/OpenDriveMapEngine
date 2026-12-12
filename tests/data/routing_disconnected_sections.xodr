@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenDRIVE>
+  <header revMajor="1" revMinor="7" name="routing-disconnected-sections"
+          version="1.00" date="2026-08-24" north="4" south="-4" east="30" west="0"/>
+  <road name="broken-chain" length="30" id="20" junction="-1" rule="RHT">
+    <link/>
+    <planView>
+      <geometry s="0" x="0" y="0" hdg="0" length="30"><line/></geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <center><lane id="0" type="none"><link/></lane></center>
+        <right><lane id="-1" type="driving"><link><successor id="-1"/></link><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane></right>
+      </laneSection>
+      <laneSection s="10">
+        <center><lane id="0" type="none"><link/></lane></center>
+        <right>
+          <lane id="-1" type="driving"><link><predecessor id="-1"/><successor id="-1"/></link><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane>
+          <lane id="-2" type="driving"><link/><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane>
+        </right>
+      </laneSection>
+      <laneSection s="20">
+        <center><lane id="0" type="none"><link/></lane></center>
+        <!-- Conflicting reciprocal link deliberately breaks the otherwise
+             same-id continuation from the preceding section. -->
+        <right><lane id="-1" type="driving"><link><predecessor id="-2"/></link><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane></right>
+      </laneSection>
+    </lanes>
+  </road>
+
+  <!-- Compatible reciprocal links preserve a continuous lane-section chain. -->
+  <road name="compatible-sections" length="30" id="21" junction="-1" rule="RHT">
+    <link/>
+    <planView>
+      <geometry s="0" x="40" y="0" hdg="0" length="30"><line/></geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <center><lane id="0" type="none"><link/></lane></center>
+        <right><lane id="-1" type="driving"><link><successor id="-1"/></link><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane></right>
+      </laneSection>
+      <laneSection s="10">
+        <center><lane id="0" type="none"><link/></lane></center>
+        <right><lane id="-1" type="driving"><link><predecessor id="-1"/><successor id="-1"/></link><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane></right>
+      </laneSection>
+      <laneSection s="20">
+        <center><lane id="0" type="none"><link/></lane></center>
+        <right><lane id="-1" type="driving"><link><predecessor id="-1"/></link><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane></right>
+      </laneSection>
+    </lanes>
+  </road>
+
+  <!-- A direct road connection with a compatible target predecessor. -->
+  <road name="compatible-road-source" length="10" id="30" junction="-1" rule="RHT">
+    <link><successor elementType="road" elementId="31" contactPoint="start"/></link>
+    <planView><geometry s="0" x="100" y="50" hdg="0" length="10"><line/></geometry></planView>
+    <lanes><laneSection s="0">
+      <center><lane id="0" type="none"><link/></lane></center>
+      <right><lane id="-1" type="driving"><link><successor id="-1"/></link><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane></right>
+    </laneSection></lanes>
+  </road>
+  <road name="compatible-road-target" length="10" id="31" junction="-1" rule="RHT">
+    <link><predecessor elementType="road" elementId="30" contactPoint="end"/></link>
+    <planView><geometry s="0" x="110" y="50" hdg="0" length="10"><line/></geometry></planView>
+    <lanes><laneSection s="0">
+      <center><lane id="0" type="none"><link/></lane></center>
+      <right><lane id="-1" type="driving"><link><predecessor id="-1"/></link><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane></right>
+    </laneSection></lanes>
+  </road>
+
+  <!-- The source maps to target lane -1, but that lane explicitly names -2 as
+       its predecessor. The direct connection must therefore be rejected. -->
+  <road name="conflicting-road-source" length="10" id="40" junction="-1" rule="RHT">
+    <link><successor elementType="road" elementId="41" contactPoint="start"/></link>
+    <planView><geometry s="0" x="100" y="100" hdg="0" length="10"><line/></geometry></planView>
+    <lanes><laneSection s="0">
+      <center><lane id="0" type="none"><link/></lane></center>
+      <right>
+        <lane id="-1" type="driving"><link><successor id="-1"/></link><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane>
+        <lane id="-2" type="driving"><link/><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane>
+      </right>
+    </laneSection></lanes>
+  </road>
+  <road name="conflicting-road-target" length="10" id="41" junction="-1" rule="RHT">
+    <link><predecessor elementType="road" elementId="40" contactPoint="end"/></link>
+    <planView><geometry s="0" x="110" y="100" hdg="0" length="10"><line/></geometry></planView>
+    <lanes><laneSection s="0">
+      <center><lane id="0" type="none"><link/></lane></center>
+      <right><lane id="-1" type="driving"><link><predecessor id="-2"/></link><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane></right>
+    </laneSection></lanes>
+  </road>
+
+  <!-- Junction laneLink is the source mapping. contactPoint=end makes the
+       connecting lane's successor its reciprocal declaration. -->
+  <road name="compatible-junction-source" length="10" id="50" junction="-1" rule="RHT">
+    <link><successor elementType="junction" elementId="j50"/></link>
+    <planView><geometry s="0" x="200" y="150" hdg="0" length="10"><line/></geometry></planView>
+    <lanes><laneSection s="0">
+      <center><lane id="0" type="none"><link/></lane></center>
+      <right><lane id="-1" type="driving"><link/><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane></right>
+    </laneSection></lanes>
+  </road>
+  <road name="compatible-junction-target" length="10" id="51" junction="j50" rule="RHT">
+    <link><successor elementType="road" elementId="50" contactPoint="end"/></link>
+    <planView><geometry s="0" x="200" y="150" hdg="0" length="10"><line/></geometry></planView>
+    <lanes><laneSection s="0">
+      <center><lane id="0" type="none"><link/></lane></center>
+      <left><lane id="1" type="driving"><link><successor id="-1"/></link><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane></left>
+    </laneSection></lanes>
+  </road>
+
+  <road name="conflicting-junction-source" length="10" id="60" junction="-1" rule="RHT">
+    <link><successor elementType="junction" elementId="j60"/></link>
+    <planView><geometry s="0" x="200" y="200" hdg="0" length="10"><line/></geometry></planView>
+    <lanes><laneSection s="0">
+      <center><lane id="0" type="none"><link/></lane></center>
+      <right>
+        <lane id="-1" type="driving"><link/><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane>
+        <lane id="-2" type="driving"><link/><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane>
+      </right>
+    </laneSection></lanes>
+  </road>
+  <road name="conflicting-junction-target" length="10" id="61" junction="j60" rule="RHT">
+    <link><successor elementType="road" elementId="60" contactPoint="end"/></link>
+    <planView><geometry s="0" x="200" y="200" hdg="0" length="10"><line/></geometry></planView>
+    <lanes><laneSection s="0">
+      <center><lane id="0" type="none"><link/></lane></center>
+      <left><lane id="1" type="driving"><link><successor id="-2"/></link><width sOffset="0" a="3.5" b="0" c="0" d="0"/></lane></left>
+    </laneSection></lanes>
+  </road>
+
+  <junction id="j50" name="compatible-junction">
+    <connection id="0" incomingRoad="50" connectingRoad="51" contactPoint="end">
+      <laneLink from="-1" to="1"/>
+    </connection>
+  </junction>
+  <junction id="j60" name="conflicting-junction">
+    <connection id="0" incomingRoad="60" connectingRoad="61" contactPoint="end">
+      <laneLink from="-1" to="1"/>
+    </connection>
+  </junction>
+</OpenDRIVE>

@@ -1,0 +1,26 @@
+# Build trees (build, build-core, build-v2, build-codex-*, build-agent-*, ...)
+build/
+build-*/
+cmake-build-*/
+CMakeUserPresets.json
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Scratch / local archival / copyright submission artefacts
+tmp/
+output/
+backup/
+copyright_materials/
+软著/
+old.txt
+*.7z
+
+# Compiled artefacts
+*.o
+*.a
+*.so
+*.dylib
+*.exe

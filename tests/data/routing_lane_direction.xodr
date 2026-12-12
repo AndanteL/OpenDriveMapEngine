@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenDRIVE>
+    <header revMajor="1" revMinor="7" name="lane-direction-test" version="1.00" date="2026-08-23"
+            north="30" south="-5" east="25" west="0"/>
+
+    <!-- RHT: negative lanes travel with +s; positive lanes travel with -s. -->
+    <road name="rht-a" length="10" id="rht-a" junction="-1" rule="RHT">
+        <link><successor elementType="road" elementId="rht-b" contactPoint="start"/></link>
+        <planView><geometry s="0" x="0" y="0" hdg="0" length="10"><line/></geometry></planView>
+        <lanes>
+            <laneSection s="0">
+                <left><lane id="1" type="driving" level="false"><link><successor id="1"/></link><width sOffset="0" a="3" b="0" c="0" d="0"/></lane></left>
+                <center><lane id="0" type="none" level="false"/></center>
+                <right><lane id="-1" type="driving" level="false"><link><successor id="-1"/></link><width sOffset="0" a="3" b="0" c="0" d="0"/></lane></right>
+            </laneSection>
+            <laneSection s="5">
+                <left><lane id="1" type="driving" level="false"><link><predecessor id="1"/><successor id="1"/></link><width sOffset="0" a="3" b="0" c="0" d="0"/></lane></left>
+                <center><lane id="0" type="none" level="false"/></center>
+                <right><lane id="-1" type="driving" level="false"><link><predecessor id="-1"/><successor id="-1"/></link><width sOffset="0" a="3" b="0" c="0" d="0"/></lane></right>
+            </laneSection>
+        </lanes>
+    </road>
+    <road name="rht-b" length="10" id="rht-b" junction="-1" rule="RHT">
+        <link><predecessor elementType="road" elementId="rht-a" contactPoint="end"/></link>
+        <planView><geometry s="0" x="10" y="0" hdg="0" length="10"><line/></geometry></planView>
+        <lanes><laneSection s="0">
+            <left><lane id="1" type="driving" level="false"><link><predecessor id="1"/></link><width sOffset="0" a="3" b="0" c="0" d="0"/></lane></left>
+            <center><lane id="0" type="none" level="false"/></center>
+            <right><lane id="-1" type="driving" level="false"><link><predecessor id="-1"/></link><width sOffset="0" a="3" b="0" c="0" d="0"/></lane></right>
+        </laneSection></lanes>
+    </road>
+
+    <!-- LHT reverses the nominal lane-sign convention. -->
+    <road name="lht-c" length="10" id="lht-c" junction="-1" rule="LHT">
+        <link><successor elementType="road" elementId="lht-d" contactPoint="start"/></link>
+        <planView><geometry s="0" x="0" y="20" hdg="0" length="10"><line/></geometry></planView>
+        <lanes><laneSection s="0">
+            <left><lane id="1" type="driving" level="false"><link><successor id="1"/></link><width sOffset="0" a="3" b="0" c="0" d="0"/></lane></left>
+            <center><lane id="0" type="none" level="false"/></center>
+            <right><lane id="-1" type="driving" level="false"><link><successor id="-1"/></link><width sOffset="0" a="3" b="0" c="0" d="0"/></lane></right>
+        </laneSection></lanes>
+    </road>
+    <road name="lht-d" length="10" id="lht-d" junction="-1" rule="LHT">
+        <link><predecessor elementType="road" elementId="lht-c" contactPoint="end"/></link>
+        <planView><geometry s="0" x="10" y="20" hdg="0" length="10"><line/></geometry></planView>
+        <lanes><laneSection s="0">
+            <left><lane id="1" type="driving" level="false"><link><predecessor id="1"/></link><width sOffset="0" a="3" b="0" c="0" d="0"/></lane></left>
+            <center><lane id="0" type="none" level="false"/></center>
+            <right><lane id="-1" type="driving" level="false"><link><predecessor id="-1"/></link><width sOffset="0" a="3" b="0" c="0" d="0"/></lane></right>
+        </laneSection></lanes>
+    </road>
+</OpenDRIVE>
