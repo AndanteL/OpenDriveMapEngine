@@ -3,7 +3,7 @@
 [![CI](https://github.com/AndanteL/OpenDriveMapEngine/actions/workflows/ci.yml/badge.svg)](https://github.com/AndanteL/OpenDriveMapEngine/actions/workflows/ci.yml)
 [![C++14](https://img.shields.io/badge/C%2B%2B-14-blue.svg)](https://isocpp.org/)
 [![CMake](https://img.shields.io/badge/CMake-%E2%89%A53.13-064F8C.svg)](https://cmake.org/)
-[![License](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
 **OpenDriveMapEngine**（CMake 工程名 `NewMap`）是一个面向自动驾驶与仿真系统（如 VTD）的 **C++14 OpenDRIVE (`.xodr`) 高精地图解析、方向化车道/道路导航、V2 动态二进制快照与 System V 共享内存服务，以及 ASAM OSI 3.7.0 适配引擎**。
 
@@ -314,10 +314,11 @@ osi3::HostVehicleData host_vehicle_data = builder.BuildHostVehicleData(host);
 
 ## 许可证与第三方组件
 
-本项目采用 [Apache License 2.0](LICENSE) 开源协议。仓库内嵌的第三方组件保留其原有许可证与版权声明：
+本项目整体采用 [GNU General Public License v3.0 (GPLv3)](LICENSE) 开源协议。仓库内嵌的以下 GPLv3 兼容第三方组件及样例保留其原有许可证与版权声明：
 
 - **libOpenDRIVE**（核心几何/网格演进基础）— Apache License 2.0
 - **odrSpiral**（VIRES Simulationstechnologie GmbH）— Apache License 2.0
 - **pugixml 1.14** — MIT License
 - **earcut.hpp**（Mapbox）— ISC License
 - **tinyxml2**（仅用于可选 `NEWMAP_BUILD_LEGACY_V1` 目标）— zlib License
+- **odrviewer.xodr**（样例地图）— MIT License
