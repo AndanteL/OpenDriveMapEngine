@@ -6,7 +6,7 @@ on:
 
 jobs:
   core:
-    name: core (${{ matrix.os }}, ${{ matrix.build_type }})
+    name: core + V2 (${{ matrix.os }}, ${{ matrix.build_type }})
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
@@ -20,6 +20,7 @@ jobs:
           cmake -S . -B build-core
           -DCMAKE_BUILD_TYPE=${{ matrix.build_type }}
           -DNEWMAP_BUILD_APP=OFF
+          -DNEWMAP_BUILD_LEGACY_V1=OFF
           -DNEWMAP_BUILD_OSI=OFF
           -DNEWMAP_BUILD_TESTS=ON
       - name: Build
@@ -28,7 +29,7 @@ jobs:
         run: ctest --test-dir build-core --output-on-failure --timeout 300
 
   sanitizers:
-    name: ASan + UBSan
+    name: ASan + UBSan (V2 + Legacy V1)
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v4
@@ -38,6 +39,7 @@ jobs:
           -DCMAKE_BUILD_TYPE=Debug
           -DCMAKE_CXX_FLAGS="-fsanitize=address,undefined -fno-sanitize-recover=undefined -fno-omit-frame-pointer"
           -DNEWMAP_BUILD_APP=OFF
+          -DNEWMAP_BUILD_LEGACY_V1=ON
           -DNEWMAP_BUILD_OSI=OFF
           -DNEWMAP_BUILD_TESTS=ON
       - name: Build
@@ -45,22 +47,23 @@ jobs:
       - name: Test
         run: ctest --test-dir build-san --output-on-failure --timeout 600
 
-  legacy-app:
-    name: legacy UDP/shared-memory app
+  apps:
+    name: V2 + Legacy V1 apps & full tests
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v4
       - name: Configure
         run: >
-          cmake -S . -B build-app
+          cmake -S . -B build-apps
           -DCMAKE_BUILD_TYPE=Release
           -DNEWMAP_BUILD_APP=ON
+          -DNEWMAP_BUILD_LEGACY_V1=ON
           -DNEWMAP_BUILD_OSI=OFF
           -DNEWMAP_BUILD_TESTS=ON
       - name: Build
-        run: cmake --build build-app -j 4
+        run: cmake --build build-apps -j 4
       - name: Test
-        run: ctest --test-dir build-app --output-on-failure --timeout 300
+        run: ctest --test-dir build-apps --output-on-failure --timeout 300
 
   # The OSI 3.7.0 adapter (NEWMAP_BUILD_OSI=ON) is intentionally not built
   # here: it needs a matching OSI v3.7.0 + Protobuf install.  Add a job that

@@ -1746,6 +1746,12 @@ RoutingGraph OpenDriveMap::get_routing_graph() const
     const auto lane_allows_direction = [](const Road& road, const Lane& lane, const bool increasing_s) {
         if (lane.id == 0)
             return false;
+        const bool traversable = lane.type == "driving" || lane.type == "entry" ||
+                                 lane.type == "exit" || lane.type == "onRamp" ||
+                                 lane.type == "offRamp" || lane.type == "connectingRamp" ||
+                                 lane.type == "bidirectional";
+        if (!traversable)
+            return false;
         if (lane.type == "bidirectional")
             return true;
         const bool nominal_increasing_s = road.left_hand_traffic ? lane.id > 0 : lane.id < 0;

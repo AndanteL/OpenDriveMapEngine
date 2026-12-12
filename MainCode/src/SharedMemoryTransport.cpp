@@ -906,8 +906,8 @@ bool ValidateCanonicalLegacyV1ControlSnapshot(
         snapshot, CanonicalLegacyV1Schema(), error);
 }
 
-bool ReadSystemVLegacyPayload(
-    const LegacyPayloadSchema& expected_schema,
+static bool ReadSystemVPayloadImpl(
+    const LegacyPayloadSchema* expected_schema,
     const SharedMemoryReadOptions& options,
     std::vector<std::uint8_t>* destination,
     SharedMemoryControlSnapshot* snapshot,
@@ -956,7 +956,8 @@ bool ReadSystemVLegacyPayload(
         std::uint64_t token = 0;
         if (BeginControlRead(control, &current, &token))
         {
-            if (!ValidateControlSnapshotAgainstSchema(current, expected_schema,
+            if (expected_schema != nullptr &&
+                !ValidateControlSnapshotAgainstSchema(current, *expected_schema,
                                                       error))
             {
                 destination->clear();
@@ -1014,6 +1015,26 @@ bool ReadSystemVLegacyPayload(
     destination->clear();
     SetError(error, "shared-memory payload did not reach a stable published generation within the read attempt limit");
     return false;
+}
+
+bool ReadSystemVLegacyPayload(
+    const LegacyPayloadSchema& expected_schema,
+    const SharedMemoryReadOptions& options,
+    std::vector<std::uint8_t>* destination,
+    SharedMemoryControlSnapshot* snapshot,
+    std::string* error)
+{
+    return ReadSystemVPayloadImpl(&expected_schema, options, destination,
+                                  snapshot, error);
+}
+
+bool ReadSystemVBlobPayload(
+    const SharedMemoryReadOptions& options,
+    std::vector<std::uint8_t>* destination,
+    SharedMemoryControlSnapshot* snapshot,
+    std::string* error)
+{
+    return ReadSystemVPayloadImpl(nullptr, options, destination, snapshot, error);
 }
 
 bool ReadCanonicalLegacyV1Payload(
@@ -1125,6 +1146,8 @@ bool PublishSystemV(const LegacyPayloadView& payload,
         SetError(error, "configured shared-memory payload capacity overflows size_t");
         return false;
     }
+    if (payload_capacity < options.minimum_payload_capacity)
+        payload_capacity = options.minimum_payload_capacity;
 
     // Reject a configuration that cannot possibly own an existing stable IPC
     // set before IPC_CREAT can allocate a stray fixed-key semaphore. The same

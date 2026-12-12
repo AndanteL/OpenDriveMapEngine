@@ -1,5 +1,7 @@
 # System V 共享内存协议
 
+> 新应用默认使用 V2 动态载荷，见 [V2 地图共享内存协议](MAP_PROTOCOL_V2.md)。本文描述保留的 V1 固定布局兼容层。
+
 `NewMap` 为兼容既有消费者，继续在 payload key `0x678` 上发布原有 V1 字节流。V1 是本机 ABI，只支持本项目冻结的 64 位 `size_t`、32 位 `int`、IEEE-754 `double` 和当前 packed 结构；它不是跨平台文件格式。
 
 ## V1 payload 顺序

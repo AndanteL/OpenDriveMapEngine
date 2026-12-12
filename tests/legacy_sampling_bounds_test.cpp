@@ -1,5 +1,5 @@
 #define main newmap_legacy_application_main
-#include "../MainCode/src/main.cpp"
+#include "../MainCode/legacy_v1/main.cpp"
 #undef main
 
 #include <algorithm>

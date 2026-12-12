@@ -207,6 +207,15 @@ bool ReadCanonicalLegacyV1Payload(
     SharedMemoryControlSnapshot* snapshot = nullptr,
     std::string* error = nullptr);
 
+// Reads one stable generation of an arbitrary V2 payload. Unlike the legacy
+// reader it does not require a fixed section schema; the caller parses and
+// validates the returned bytes with MapSnapshotV2::Deserialize.
+bool ReadSystemVBlobPayload(
+    const SharedMemoryReadOptions& options,
+    std::vector<std::uint8_t>* destination,
+    SharedMemoryControlSnapshot* snapshot = nullptr,
+    std::string* error = nullptr);
+
 struct SharedMemoryPublishOptions
 {
     int payload_key = 0x678;
@@ -217,6 +226,9 @@ struct SharedMemoryPublishOptions
     // follow the actual route count. This avoids an EINVAL failure when a later
     // route is longer than the first route published into the persistent key.
     std::size_t max_route_entries = 1024;
+    // Optional high-water mark for variable V2 payloads. The segment can be
+    // reused for later payloads up to this capacity without an in-place resize.
+    std::size_t minimum_payload_capacity = 0;
     std::uint32_t writer_lock_timeout_ms = 60000;
     // Fixed-key publication must keep the control segment enabled; otherwise
     // a V2 reader can accept bytes being rewritten under an old even sequence.

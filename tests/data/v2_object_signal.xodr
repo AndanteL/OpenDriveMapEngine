@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenDRIVE>
+  <header revMajor="1" revMinor="7" name="v2-object-signal"
+          version="1.00" date="2026-11-21" north="5" south="-5" east="20" west="0"/>
+  <road name="v2-road" length="20" id="3" junction="-1" rule="RHT">
+    <link/>
+    <planView>
+      <geometry s="0" x="0" y="0" hdg="0" length="20"><line/></geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link/>
+            <width sOffset="0" a="3.5" b="0" c="0" d="0"/>
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false"><link/></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link/>
+            <width sOffset="0" a="3.5" b="0" c="0" d="0"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects>
+      <object id="obj1" type="pole" name="pole" s="5" t="-5" zOffset="0"
+              length="0.2" width="0.2" height="3" hdg="0" pitch="0" roll="0">
+        <outlines>
+          <outline id="1" fillType="none" laneType="none" outer="true" closed="true">
+            <cornerRoad id="1" s="5" t="-5" dz="0" height="3"/>
+            <cornerRoad id="2" s="5.2" t="-5" dz="0" height="3"/>
+            <cornerRoad id="3" s="5.2" t="-4.8" dz="0" height="3"/>
+            <cornerRoad id="4" s="5" t="-4.8" dz="0" height="3"/>
+          </outline>
+        </outlines>
+        <repeat s="5" length="0" distance="0" tStart="-5" tEnd="-5"
+                widthStart="0.2" widthEnd="0.2" heightStart="3" heightEnd="3"
+                zOffsetStart="0" zOffsetEnd="0"/>
+        <validity fromLane="-1" toLane="-1"/>
+      </object>
+    </objects>
+    <signals>
+      <signal id="7" name="default-validity" s="10" t="-3.5"
+              dynamic="no" orientation="+" zOffset="0"
+              country="DEU" type="274" subtype="1"
+              height="2.0" width="0.6">
+        <validity fromLane="-1" toLane="-1"/>
+      </signal>
+    </signals>
+  </road>
+</OpenDRIVE>

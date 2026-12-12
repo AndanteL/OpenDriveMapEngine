@@ -4,7 +4,7 @@ if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)
     set(CMAKE_BUILD_TYPE Release CACHE STRING "Build type" FORCE)
 endif()
 
-project(NewMap VERSION 0.6.0 DESCRIPTION ".xodr library")
+project(NewMap VERSION 0.7.0 DESCRIPTION ".xodr library")
 set(CMAKE_CXX_STANDARD 14)
 set(CMAKE_CXX_STANDARD_REQUIRED True)
 
@@ -13,6 +13,7 @@ find_package(Threads REQUIRED)
 option(NEWMAP_BUILD_APP "Build the UDP/shared-memory application" ON)
 option(NEWMAP_BUILD_OSI "Build the OSI 3.7.0 GroundTruth/HostVehicleData adapter" OFF)
 option(NEWMAP_BUILD_TESTS "Build parser, routing and OSI regression tests" ON)
+option(NEWMAP_BUILD_LEGACY_V1 "Build the historical fixed-array V1 application/tests" OFF)
 
 include(GNUInstallDirs)
 set(SOURCES
@@ -51,6 +52,19 @@ if(MSVC)
     set(CMAKE_WINDOWS_EXPORT_ALL_SYMBOLS 1)
 else()
     target_compile_options(OpenDrive PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+
+add_library(NewMapV2Data STATIC src/MapSnapshotV2.cpp)
+target_include_directories(
+        NewMapV2Data PUBLIC
+        $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
+        $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>
+)
+target_link_libraries(NewMapV2Data PUBLIC OpenDrive)
+if(MSVC)
+    target_compile_options(NewMapV2Data PRIVATE /W4)
+else()
+    target_compile_options(NewMapV2Data PRIVATE -Wall -Wextra -Wpedantic)
 endif()
 
 # Keep the modernized route search reusable by both the legacy application and
@@ -99,15 +113,30 @@ if(UNIX)
     endif()
 endif()
 
-if(NEWMAP_BUILD_APP)
-    add_executable(NewMap
-            MainCode/src/main.cpp
-            MainCode/src/tinyxml2.cpp
+if(UNIX)
+    add_library(NewMapV2Ipc STATIC MainCode/src/MapBlobTransport.cpp)
+    target_include_directories(
+            NewMapV2Ipc PUBLIC
+            $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/MainCode/include>
+            $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>
     )
+    target_link_libraries(NewMapV2Ipc PUBLIC NewMapIpc)
+    if(MSVC)
+        target_compile_options(NewMapV2Ipc PRIVATE /W4)
+    else()
+        target_compile_options(NewMapV2Ipc PRIVATE -Wall -Wextra -Wpedantic)
+    endif()
+endif()
+
+if(NEWMAP_BUILD_APP)
+    add_executable(NewMap MainCode/src/main_v2.cpp)
     target_include_directories(NewMap PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/MainCode/include)
-    target_link_libraries(NewMap PRIVATE NewMapRouting NewMapLegacyTopology Threads::Threads)
+    target_link_libraries(NewMap PRIVATE
+            NewMapV2Data
+            NewMapRouting
+            Threads::Threads)
     if(UNIX)
-        target_link_libraries(NewMap PRIVATE NewMapIpc)
+        target_link_libraries(NewMap PRIVATE NewMapV2Ipc)
     endif()
     if(UNIX AND NOT APPLE)
         target_link_libraries(NewMap PRIVATE rt)
@@ -116,6 +145,25 @@ if(NEWMAP_BUILD_APP)
         target_compile_options(NewMap PRIVATE /W4)
     else()
         target_compile_options(NewMap PRIVATE -Wall -Wextra -Wpedantic)
+    endif()
+endif()
+
+if(NEWMAP_BUILD_LEGACY_V1)
+    add_executable(NewMapLegacyV1
+            MainCode/legacy_v1/main.cpp
+            MainCode/src/tinyxml2.cpp)
+    target_include_directories(NewMapLegacyV1 PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/MainCode/include)
+    target_link_libraries(NewMapLegacyV1 PRIVATE NewMapRouting NewMapLegacyTopology Threads::Threads)
+    if(UNIX)
+        target_link_libraries(NewMapLegacyV1 PRIVATE NewMapIpc)
+    endif()
+    if(UNIX AND NOT APPLE)
+        target_link_libraries(NewMapLegacyV1 PRIVATE rt)
+    endif()
+    if(MSVC)
+        target_compile_options(NewMapLegacyV1 PRIVATE /W4)
+    else()
+        target_compile_options(NewMapLegacyV1 PRIVATE -Wall -Wextra -Wpedantic)
     endif()
 endif()
 
@@ -206,39 +254,41 @@ if(NEWMAP_BUILD_TESTS)
         newmap_test_assertions(shared_memory_transport_test)
         add_test(NAME shared_memory_transport COMMAND shared_memory_transport_test)
 
-        add_executable(legacy_sampling_bounds_test
-                tests/legacy_sampling_bounds_test.cpp
-                MainCode/src/tinyxml2.cpp)
-        target_link_libraries(
-                legacy_sampling_bounds_test PRIVATE
-                NewMapRouting
-                NewMapLegacyTopology
-                NewMapIpc
-                Threads::Threads)
-        newmap_test_assertions(legacy_sampling_bounds_test)
-        add_test(NAME legacy_sampling_bounds
-                 COMMAND legacy_sampling_bounds_test bounds ${CMAKE_CURRENT_SOURCE_DIR}/1111.xodr)
-        add_test(NAME legacy_lane_metadata
-                 COMMAND legacy_sampling_bounds_test metadata
-                         ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/legacy_two_sections.xodr)
-        add_test(NAME legacy_multi_section_sampling
-                 COMMAND legacy_sampling_bounds_test sections
-                         ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/legacy_two_sections.xodr)
-        add_test(NAME legacy_multi_section_topology
-                 COMMAND legacy_sampling_bounds_test topology
-                         ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/legacy_topology_sections.xodr)
-        add_test(NAME legacy_topology_key_collision
-                 COMMAND legacy_sampling_bounds_test collision
-                         ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/legacy_topology_collision.xodr)
-        add_test(NAME legacy_sampling_slot_collision
-                 COMMAND legacy_sampling_bounds_test sampling-collision
-                         ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/legacy_sampling_slot_collision.xodr)
-        add_test(NAME legacy_signal_default_validity
-                 COMMAND legacy_sampling_bounds_test signal
-                         ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/osi_signal_default_validity.xodr)
-        add_test(NAME legacy_reference_curve
-                 COMMAND legacy_sampling_bounds_test reference
-                         ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/legacy_reference_curve.xodr)
+        if(NEWMAP_BUILD_LEGACY_V1)
+            add_executable(legacy_sampling_bounds_test
+                    tests/legacy_sampling_bounds_test.cpp
+                    MainCode/src/tinyxml2.cpp)
+            target_link_libraries(
+                    legacy_sampling_bounds_test PRIVATE
+                    NewMapRouting
+                    NewMapLegacyTopology
+                    NewMapIpc
+                    Threads::Threads)
+            newmap_test_assertions(legacy_sampling_bounds_test)
+            add_test(NAME legacy_sampling_bounds
+                     COMMAND legacy_sampling_bounds_test bounds ${CMAKE_CURRENT_SOURCE_DIR}/1111.xodr)
+            add_test(NAME legacy_lane_metadata
+                     COMMAND legacy_sampling_bounds_test metadata
+                             ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/legacy_two_sections.xodr)
+            add_test(NAME legacy_multi_section_sampling
+                     COMMAND legacy_sampling_bounds_test sections
+                             ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/legacy_two_sections.xodr)
+            add_test(NAME legacy_multi_section_topology
+                     COMMAND legacy_sampling_bounds_test topology
+                             ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/legacy_topology_sections.xodr)
+            add_test(NAME legacy_topology_key_collision
+                     COMMAND legacy_sampling_bounds_test collision
+                             ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/legacy_topology_collision.xodr)
+            add_test(NAME legacy_sampling_slot_collision
+                     COMMAND legacy_sampling_bounds_test sampling-collision
+                             ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/legacy_sampling_slot_collision.xodr)
+            add_test(NAME legacy_signal_default_validity
+                     COMMAND legacy_sampling_bounds_test signal
+                             ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/osi_signal_default_validity.xodr)
+            add_test(NAME legacy_reference_curve
+                     COMMAND legacy_sampling_bounds_test reference
+                             ${CMAKE_CURRENT_SOURCE_DIR}/tests/data/legacy_reference_curve.xodr)
+        endif()
     endif()
 
     add_executable(map_request_queue_test tests/map_request_queue_test.cpp)
@@ -247,10 +297,31 @@ if(NEWMAP_BUILD_TESTS)
     newmap_test_assertions(map_request_queue_test)
     add_test(NAME map_request_queue COMMAND map_request_queue_test)
 
+    add_executable(map_snapshot_v2_test tests/map_snapshot_v2_test.cpp)
+    target_link_libraries(map_snapshot_v2_test PRIVATE NewMapV2Data NewMapRouting)
+    newmap_test_assertions(map_snapshot_v2_test)
+    add_test(NAME map_snapshot_v2 COMMAND map_snapshot_v2_test ${CMAKE_CURRENT_SOURCE_DIR})
+
+    add_executable(map_snapshot_v2_corruption_test tests/map_snapshot_v2_corruption_test.cpp)
+    target_link_libraries(map_snapshot_v2_corruption_test PRIVATE NewMapV2Data)
+    add_test(NAME map_snapshot_v2_corruption
+             COMMAND map_snapshot_v2_corruption_test ${CMAKE_CURRENT_SOURCE_DIR})
+
+    add_executable(v2_app_config_test tests/v2_app_config_test.cpp)
+    target_include_directories(v2_app_config_test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/MainCode/include)
+    add_test(NAME v2_app_config COMMAND v2_app_config_test)
+
     add_executable(legacy_value_parsing_test tests/legacy_value_parsing_test.cpp)
     target_include_directories(legacy_value_parsing_test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/MainCode/include)
     target_link_libraries(legacy_value_parsing_test PRIVATE OpenDrive)
     add_test(NAME legacy_value_parsing COMMAND legacy_value_parsing_test)
+
+    if(UNIX)
+        add_executable(map_blob_transport_test tests/map_blob_transport_test.cpp)
+        target_link_libraries(map_blob_transport_test PRIVATE NewMapV2Ipc Threads::Threads)
+        newmap_test_assertions(map_blob_transport_test)
+        add_test(NAME map_blob_transport COMMAND map_blob_transport_test)
+    endif()
 
     add_executable(legacy_map_abi_test tests/legacy_map_abi_test.cpp)
     target_include_directories(legacy_map_abi_test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/MainCode/include)
@@ -276,20 +347,24 @@ if(NEWMAP_BUILD_TESTS)
 endif()
 
 install(
-        TARGETS OpenDrive NewMapRouting NewMapLegacyTopology
+        TARGETS OpenDrive NewMapRouting NewMapLegacyTopology NewMapV2Data
         EXPORT OpenDriveTargets
         INCLUDES DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}
         LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
         ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR}
         RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
+install(FILES include/MapSnapshotV2.h DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
 install(FILES MainCode/include/FindRoute.h DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
+install(FILES MainCode/include/MapBlobTransport.h DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
 install(FILES MainCode/include/MapRequestQueue.h DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
 install(FILES MainCode/include/LegacyMapData.h DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
+install(FILES MainCode/include/LegacyValueParsing.h DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
 install(FILES MainCode/include/LegacyLaneTopology.h DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
+install(FILES MainCode/include/V2AppConfig.h DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
 if(UNIX)
     install(
-            TARGETS NewMapIpc
+            TARGETS NewMapIpc NewMapV2Ipc
             EXPORT OpenDriveTargets
             INCLUDES DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}
             LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
